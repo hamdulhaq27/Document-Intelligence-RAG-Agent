@@ -9,6 +9,7 @@ import pytest
 
 from app.ingestion import (
     IngestionError,
+    block_to_paragraph,
     compute_sha256,
     extract_pdf,
     extract_txt,
@@ -145,3 +146,27 @@ def test_whitespace_only_text_is_rejected():
     with pytest.raises(IngestionError) as error:
         extract_txt(b"  \n\t  ")
     assert error.value.code == "no_text"
+
+
+
+# ---------- paragraph rebuilding ----------
+
+def test_block_lines_become_one_paragraph():
+    assert block_to_paragraph("the existing\ndocument is\nrejected.\n") == "the existing document is rejected."
+
+
+def test_line_end_hyphen_is_joined():
+    assert block_to_paragraph("The retrieval sys-\ntem returns chunks.") == "The retrieval system returns chunks."
+
+
+def test_pdf_paragraphs_are_separated_by_blank_lines():
+    document = pymupdf.open()
+    page = document.new_page()
+    page.insert_text((72, 72), "First paragraph wraps onto", fontsize=11)
+    page.insert_text((72, 86), "a second line here.", fontsize=11)
+    page.insert_text((72, 200), "Second paragraph is far below the first.", fontsize=11)
+    result = extract_pdf(document.tobytes(), MIN_CHARS)
+    assert result.pages[0].text == (
+        "First paragraph wraps onto a second line here.\n\n"
+        "Second paragraph is far below the first."
+    )
