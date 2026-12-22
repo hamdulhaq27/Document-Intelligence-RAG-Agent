@@ -5,15 +5,15 @@ clean text, store files, or detect duplicates; other modules do that.
 """
 
 import hashlib
-from dataclasses import dataclass, field
-from pathlib import PurePath
-import pymupdf
-import hashlib
 import re
 from dataclasses import dataclass, field
+from pathlib import PurePath
+
+import pymupdf
 
 SUPPORTED_EXTENSIONS = {".pdf", ".txt"}
 _LINE_END_HYPHEN = re.compile(r"(\w)-\n(\w)")
+
 
 class IngestionError(Exception):
     """A file was rejected. `message` is safe to show to the user."""
@@ -67,6 +67,7 @@ def count_meaningful_chars(text: str) -> int:
     """Count letters and digits, ignoring whitespace and punctuation."""
     return sum(1 for char in text if char.isalnum())
 
+
 def block_to_paragraph(block_text: str) -> str:
     """Turn one PyMuPDF text block into a single clean paragraph.
 
@@ -92,6 +93,7 @@ def page_to_text(page: pymupdf.Page) -> str:
             paragraphs.append(paragraph)
     return "\n\n".join(paragraphs)
 
+
 def extract_pdf(file_bytes: bytes, min_page_chars: int) -> ExtractionResult:
     """Extract text page by page. Skip pages that have almost no text."""
     try:
@@ -108,7 +110,7 @@ def extract_pdf(file_bytes: bytes, min_page_chars: int) -> ExtractionResult:
         skipped_pages: list[int] = []
         for page in document:
             page_number = page.number + 1  # PyMuPDF counts from 0
-            text = page_to_text(page)  
+            text = page_to_text(page)
             if count_meaningful_chars(text) < min_page_chars:
                 skipped_pages.append(page_number)
             else:

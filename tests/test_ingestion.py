@@ -37,6 +37,7 @@ def make_pdf(page_texts: list[str], password: str | None = None) -> bytes:
 
 # ---------- validate_upload ----------
 
+
 def test_accepts_pdf_and_txt():
     assert validate_upload(make_pdf([LONG_TEXT]), "report.pdf", ONE_MB) == ".pdf"
     assert validate_upload(b"hello", "notes.txt", ONE_MB) == ".txt"
@@ -68,6 +69,7 @@ def test_file_exactly_at_limit_is_accepted():
 
 # ---------- compute_sha256 ----------
 
+
 def test_sha256_is_stable_and_content_based():
     assert compute_sha256(b"abc") == compute_sha256(b"abc")
     assert compute_sha256(b"abc") != compute_sha256(b"abd")
@@ -76,8 +78,11 @@ def test_sha256_is_stable_and_content_based():
 
 # ---------- extract_pdf ----------
 
+
 def test_pdf_pages_keep_one_based_page_numbers():
-    result = extract_pdf(make_pdf(["First page. " + LONG_TEXT, "Second page. " + LONG_TEXT]), MIN_CHARS)
+    result = extract_pdf(
+        make_pdf(["First page. " + LONG_TEXT, "Second page. " + LONG_TEXT]), MIN_CHARS
+    )
     assert result.page_count == 2
     assert [page.page_number for page in result.pages] == [1, 2]
     assert "First page" in result.pages[0].text
@@ -116,8 +121,9 @@ def test_corrupt_pdf_is_rejected(file_bytes):
 
 # ---------- extract_txt ----------
 
+
 def test_utf8_text_is_read_as_one_unit():
-    result = extract_txt("Café notes about RAG.".encode("utf-8"))
+    result = extract_txt("Café notes about RAG.".encode())
     assert result.pages[0].text == "Café notes about RAG."
     assert result.pages[0].page_number is None
     assert result.encoding == "utf-8"
@@ -148,15 +154,21 @@ def test_whitespace_only_text_is_rejected():
     assert error.value.code == "no_text"
 
 
-
 # ---------- paragraph rebuilding ----------
 
+
 def test_block_lines_become_one_paragraph():
-    assert block_to_paragraph("the existing\ndocument is\nrejected.\n") == "the existing document is rejected."
+    assert (
+        block_to_paragraph("the existing\ndocument is\nrejected.\n")
+        == "the existing document is rejected."
+    )
 
 
 def test_line_end_hyphen_is_joined():
-    assert block_to_paragraph("The retrieval sys-\ntem returns chunks.") == "The retrieval system returns chunks."
+    assert (
+        block_to_paragraph("The retrieval sys-\ntem returns chunks.")
+        == "The retrieval system returns chunks."
+    )
 
 
 def test_pdf_paragraphs_are_separated_by_blank_lines():
@@ -167,6 +179,5 @@ def test_pdf_paragraphs_are_separated_by_blank_lines():
     page.insert_text((72, 200), "Second paragraph is far below the first.", fontsize=11)
     result = extract_pdf(document.tobytes(), MIN_CHARS)
     assert result.pages[0].text == (
-        "First paragraph wraps onto a second line here.\n\n"
-        "Second paragraph is far below the first."
+        "First paragraph wraps onto a second line here.\n\nSecond paragraph is far below the first."
     )
