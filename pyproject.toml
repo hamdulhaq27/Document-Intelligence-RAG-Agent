@@ -1,6 +1,6 @@
 [tool.ruff]
 line-length = 100
-target-version = "py311"
+target-version = "py313"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B"]
@@ -11,4 +11,8 @@ pythonpath = ["."]
 
 [tool.mypy]
 files = ["app"]
-python_version = "3.11"
+python_version = "3.13"
+
+[[tool.mypy.overrides]]
+module = "onnxruntime"
+ignore_missing_imports = true

@@ -17,3 +17,8 @@ MIN_PAGE_CHARS = int(os.getenv("MIN_PAGE_CHARS", "20"))
 # only affects new uploads, so existing documents must be re-indexed.
 CHUNK_SIZE = int(os.getenv("CHUNK_SIZE", "800"))
 CHUNK_OVERLAP = int(os.getenv("CHUNK_OVERLAP", "100"))
+
+# The embedding model and the exact version of its files. Vectors from
+# different models can't be compared, so changing either needs a re-index.
+EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL", "BAAI/bge-small-en-v1.5")
+EMBEDDING_REVISION = os.getenv("EMBEDDING_REVISION", "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a")
