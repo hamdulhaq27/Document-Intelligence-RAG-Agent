@@ -12,3 +12,8 @@ MAX_UPLOAD_BYTES = MAX_UPLOAD_MB * 1024 * 1024
 # A PDF page with fewer alphanumeric characters than this is treated as
 # textless (for example a scanned image) and skipped with a warning.
 MIN_PAGE_CHARS = int(os.getenv("MIN_PAGE_CHARS", "20"))
+
+# Chunk length and overlap, in characters (ADR-013). Changing either one
+# only affects new uploads, so existing documents must be re-indexed.
+CHUNK_SIZE = int(os.getenv("CHUNK_SIZE", "800"))
+CHUNK_OVERLAP = int(os.getenv("CHUNK_OVERLAP", "100"))
