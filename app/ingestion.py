@@ -108,7 +108,7 @@ def extract_pdf(file_bytes: bytes, min_page_chars: int) -> ExtractionResult:
 
         pages: list[PageText] = []
         skipped_pages: list[int] = []
-        for page in document:
+        for page in document.pages():
             page_number = page.number + 1  # PyMuPDF counts from 0
             text = page_to_text(page)
             if count_meaningful_chars(text) < min_page_chars:
