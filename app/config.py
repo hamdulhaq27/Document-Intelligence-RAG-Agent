@@ -24,6 +24,11 @@ CHUNK_OVERLAP = int(os.getenv("CHUNK_OVERLAP", "100"))
 EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL", "BAAI/bge-small-en-v1.5")
 EMBEDDING_REVISION = os.getenv("EMBEDDING_REVISION", "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a")
 
+# Saved inside Chroma, so opening it with a different model or version fails loudly.
+EMBEDDING_ID = f"{EMBEDDING_MODEL}@{EMBEDDING_REVISION}"
+
 # Everything DocuMind saves lives in this one folder, so it is easy to back up.
 DATA_DIR = Path(os.getenv("DATA_DIR", "data"))
 CHROMA_DIR = DATA_DIR / "chroma"
+UPLOAD_DIR = DATA_DIR / "uploads"
+REGISTRY_PATH = DATA_DIR / "registry.db"
