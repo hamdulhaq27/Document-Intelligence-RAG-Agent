@@ -5,6 +5,7 @@ thresholds live outside the code (PRD section 5, Configurability).
 """
 
 import os
+from pathlib import Path
 
 MAX_UPLOAD_MB = int(os.getenv("MAX_UPLOAD_MB", "10"))
 MAX_UPLOAD_BYTES = MAX_UPLOAD_MB * 1024 * 1024
@@ -22,3 +23,7 @@ CHUNK_OVERLAP = int(os.getenv("CHUNK_OVERLAP", "100"))
 # different models can't be compared, so changing either needs a re-index.
 EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL", "BAAI/bge-small-en-v1.5")
 EMBEDDING_REVISION = os.getenv("EMBEDDING_REVISION", "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a")
+
+# Everything DocuMind saves lives in this one folder, so it is easy to back up.
+DATA_DIR = Path(os.getenv("DATA_DIR", "data"))
+CHROMA_DIR = DATA_DIR / "chroma"
