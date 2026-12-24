@@ -8,6 +8,7 @@ __pycache__/
 
 # Secrets: API keys live here and must never be committed
 .env
+.streamlit/secrets.toml
 
-# Local data: uploaded documents, Chroma vectors, SQLite registry
+# Local data: each visit's documents, Chroma vectors and SQLite registry
 data/
