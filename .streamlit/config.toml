@@ -1,0 +1,30 @@
+# How the DocuMind page looks and behaves. Streamlit reads this file by itself.
+
+[theme]
+base = "light"
+primaryColor = "#1F5C45"             # dark green: buttons and score bars
+backgroundColor = "#F1F4EC"          # pale green-grey: the page
+secondaryBackgroundColor = "#F4F7F0" # text boxes and the upload area
+textColor = "#1C211E"                # almost black
+borderColor = "#CDD6C6"
+linkColor = "#1F5C45"
+yellowBackgroundColor = "#F7E463"    # highlighter yellow: citations only
+yellowTextColor = "#1C211E"
+redBackgroundColor = "#FBE0D8"       # the PDF tag and error messages
+redTextColor = "#A8331A"
+greenBackgroundColor = "#DCEBDD"     # the TXT tag
+greenTextColor = "#1F5C45"
+font = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+headingFontSizes = ["2.25rem", "1.6rem", "1.25rem"]
+baseRadius = "0.5rem"                # how round the corners are
+showWidgetBorder = true
+
+[client]
+toolbarMode = "minimal"              # hide the developer menu
+showErrorDetails = "none"            # never show code or file paths to visitors
+
+[server]
+maxUploadSize = 10                   # MB. Keep it equal to MAX_UPLOAD_MB in app/config.py
+
+[browser]
+gatherUsageStats = false             # don't send usage data to Streamlit

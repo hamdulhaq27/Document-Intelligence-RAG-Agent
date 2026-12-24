@@ -28,7 +28,8 @@ class SearchResult:
 
 class VectorStore:
     def __init__(self, folder: Path, embedding_model: str):
-        self._client = chromadb.PersistentClient(path=folder)
+        # Any, because Chroma's type hints leave out close().
+        self._client: Any = chromadb.PersistentClient(path=folder)
         self._collection = self._client.get_or_create_collection(
             "chunks",
             configuration={"hnsw": {"space": "cosine"}},
@@ -93,6 +94,10 @@ class VectorStore:
     def delete_document(self, document_id: str) -> None:
         """Remove every chunk of one document."""
         self._collection.delete(where={"document_id": document_id})
+
+    def close(self) -> None:
+        """Release Chroma's memory and open files. The store can't be used afterwards."""
+        self._client.close()
 
 
 def _to_metadata(document_id: str, filename: str, chunk: Chunk) -> dict[str, str | int]:

@@ -1,0 +1,135 @@
+/* Only what Streamlit's theme can't do. Colours and fonts live in
+   .streamlit/config.toml. The st-key-... names come from key= in streamlit_app.py. */
+[data-testid="stMainBlockContainer"] {
+    max-width: 1080px;
+    padding: 0 1.25rem 3rem;
+}
+
+.stApp {
+    overflow-x: clip;
+}
+
+/* Header: the huge shadow paints the green band to both edges of the window. */
+.hero {
+    background: #17392d;
+    box-shadow: 0 0 0 100vmax #17392d;
+    clip-path: inset(0 -100vmax);
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    gap: 2.5rem;
+    align-items: center;
+    padding: 1.6rem 0 6rem;
+}
+
+.hero .name {
+    color: #f1f4ec;
+    font-weight: 700;
+    display: flex;
+    gap: .5rem;
+    align-items: center;
+    margin-bottom: 2.2rem;
+}
+
+.hero .name i {
+    width: 1.35rem;
+    height: .8rem;
+    background: #f7e463;
+    transform: skewX(-14deg);
+}
+
+.hero h1 {
+    color: #fff;
+    font-size: clamp(2.1rem, 4.4vw, 3.15rem);
+    font-weight: 700;
+    line-height: 1.08;
+    letter-spacing: -.02em;
+    margin: 0 0 1rem;
+    padding: 0;
+    text-wrap: balance;
+}
+
+.hero p {
+    color: #c9d8cc;
+    font-size: 1.08rem;
+    line-height: 1.55;
+    margin: 0;
+    max-width: 34rem;
+}
+
+.hero img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Work area, answers and passages. */
+.st-key-desk,
+[class*="st-key-answer_"] {
+    background: #fff;
+    border: 1px solid #cdd6c6;
+    border-radius: .75rem;
+    padding: 1.5rem;
+}
+
+.st-key-desk {
+    margin-top: -4.6rem;
+    position: relative;
+    box-shadow: 0 14px 34px -18px rgb(23 57 45 / .45);
+}
+
+[class*="st-key-document_"] {
+    background: #f7f9f3;
+    border: 1px solid #dde4d6;
+    border-radius: .5rem;
+    padding: .8rem .9rem;
+    flex-wrap: nowrap !important;
+}
+
+[class*="st-key-passage_"] {
+    background: #fdfbe6;
+    border: 1px solid #efe07a;
+    border-radius: .5rem;
+    padding: .9rem 1.1rem;
+}
+
+/* The three steps on a first visit. */
+.steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.75rem;
+    margin-top: 1rem;
+}
+
+.steps div {
+    border-top: 3px solid #1f5c45;
+    padding-top: .8rem;
+    line-height: 1.5;
+    color: #4b564e;
+}
+
+.steps b {
+    display: block;
+    font-size: 1.08rem;
+    margin-bottom: .25rem;
+    color: #1c211e;
+}
+
+@media (max-width: 760px) {
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        padding-bottom: 5rem;
+    }
+
+    .hero .name {
+        margin-bottom: 1.4rem;
+    }
+
+    .hero h1 {
+        text-wrap: wrap;
+    }
+
+    .steps {
+        grid-template-columns: 1fr;
+    }
+}
