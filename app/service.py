@@ -55,6 +55,12 @@ class DocumentService:
         extension = validate_upload(file_bytes, display_name, config.MAX_UPLOAD_BYTES)
         sha256 = compute_sha256(file_bytes)
         self._reject_duplicate(sha256)
+        if len(self._registry.list_documents()) >= config.MAX_DOCUMENTS_PER_VISIT:
+            raise IngestionError(
+                "too_many_documents",
+                f"You can add up to {config.MAX_DOCUMENTS_PER_VISIT} documents. "
+                "Delete one to add another.",
+            )
 
         # 2. Read and chunk. Nothing is saved yet, so a rejected file leaves no trace.
         if extension == ".pdf":
@@ -65,6 +71,11 @@ class DocumentService:
         chunks = chunk_pages(pages, config.CHUNK_SIZE, config.CHUNK_OVERLAP)
         if not chunks:
             raise IngestionError("no_text", "No text was left after removing headers and footers.")
+        if len(chunks) > config.MAX_CHUNKS_PER_DOCUMENT:
+            # Embedding is the slow step, so stop here, before it starts.
+            raise IngestionError(
+                "too_long", "This document has too much text. Try splitting it into smaller files."
+            )
 
         # 3. Save. From here on, any failure must undo what was already saved.
         document_id = uuid.uuid4().hex

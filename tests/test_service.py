@@ -213,3 +213,31 @@ def test_a_legacy_encoding_gives_a_warning(service):
     result = service.ingest("Caf\u00e9 refunds take 14 days.".encode("cp1252"), "old.txt")
 
     assert any("Windows-1252" in warning for warning in result.warnings)
+
+
+def test_a_document_with_too_many_chunks_is_rejected_before_embedding(parts, monkeypatch):
+    monkeypatch.setattr(config, "MAX_CHUNKS_PER_DOCUMENT", 2)
+    # This embedder crashes when used, so the test also proves it was never called.
+    service = DocumentService(embedder=BrokenEmbedder(), **parts)
+
+    with pytest.raises(IngestionError) as error:
+        service.ingest(b"One sentence about refunds. " * 200, "long.txt")
+
+    assert error.value.code == "too_long"
+    assert parts["registry"].list_documents() == []
+    assert saved_files(parts) == []
+
+
+def test_a_visit_cannot_hold_more_documents_than_the_limit(service, parts, monkeypatch):
+    monkeypatch.setattr(config, "MAX_DOCUMENTS_PER_VISIT", 2)
+    first = service.ingest(b"The first document is about refunds.", "one.txt")
+    service.ingest(b"The second document is about shipping.", "two.txt")
+
+    with pytest.raises(IngestionError) as error:
+        service.ingest(b"The third document is about returns.", "three.txt")
+    assert error.value.code == "too_many_documents"
+
+    # Deleting one makes room again.
+    service.delete_document(first.document_id)
+    service.ingest(b"The third document is about returns.", "three.txt")
+    assert len(parts["registry"].list_documents()) == 2

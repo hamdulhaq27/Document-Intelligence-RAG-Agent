@@ -6,6 +6,7 @@ answer tied to its sources. The Answerer class at the bottom runs the whole path
 
 import logging
 import re
+import time
 from dataclasses import dataclass, field, replace
 from typing import Literal
 
@@ -61,6 +62,8 @@ class Answer:
     reason: str | None = None  # why the evidence was not enough
     dropped_labels: list[str] = field(default_factory=list)  # cited but never sent
     candidates: list[SearchResult] = field(default_factory=list)  # everything retrieved
+    # The model's unchecked reply, kept only so a developer can debug a refusal.
+    # It may be a discarded answer: never show it to users and never log it.
     raw_reply: str = ""
 
 
@@ -191,13 +194,17 @@ class Answerer:
                 f"The question is longer than {self._max_question_chars} characters."
             )
 
+        started = time.perf_counter()
         found = retrieve(
             question, self._embedder, self._store, self._top_k, self._min_similarity, document_ids
         )
 
         # Gate A: nothing similar enough, so the model is never called.
         if not found.has_evidence:
-            logger.info("Answer: insufficient evidence (no similar chunks)")
+            logger.info(
+                "Answer: insufficient_evidence (no_similar_chunks) in %.2fs",
+                time.perf_counter() - started,
+            )
             return Answer(
                 status="insufficient_evidence",
                 text="Nothing in your documents seems related to this question.",
@@ -214,14 +221,15 @@ class Answerer:
                 reason="answer_cut_off",
             )
         else:
-            answer = check_answer(_reply_text(reply), found.evidence)
+            answer = check_answer(reply_text, found.evidence)
 
         logger.info(
-            "Answer: %s (%s), %d citations, %d dropped",
+            "Answer: %s (%s), %d citations, %d dropped, in %.2fs",
             answer.status,
             answer.reason or "ok",
             len(answer.citations),
             len(answer.dropped_labels),
+            time.perf_counter() - started,
         )
         return replace(answer, candidates=found.candidates, raw_reply=reply_text)
 

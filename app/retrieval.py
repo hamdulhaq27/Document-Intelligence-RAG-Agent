@@ -42,12 +42,12 @@ def retrieve(
     candidates = store.search(embedder.embed_query(question), top_k, document_ids)
     evidence = [chunk for chunk in candidates if chunk.similarity >= min_similarity]
 
-    # Log numbers only. The question and the chunk text may be private.
+    # Log ids and scores only. The question, filename and chunk text may be private.
     logger.info(
-        "Retrieved %d chunks, %d above %.2f, best score %s",
+        "Retrieved %d chunks, %d above %.2f: %s",
         len(candidates),
         len(evidence),
         min_similarity,
-        f"{candidates[0].similarity:.3f}" if candidates else "none",
+        ", ".join(f"{chunk.chunk_id}={chunk.similarity:.3f}" for chunk in candidates) or "none",
     )
     return RetrievalResult(candidates=candidates, evidence=evidence)

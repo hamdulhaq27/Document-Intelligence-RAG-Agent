@@ -32,11 +32,17 @@ EMBEDDING_REVISION = os.getenv("EMBEDDING_REVISION", "5c38ec7c405ec4b44b94cc5a9b
 # Saved inside Chroma, so opening it with a different model or version fails loudly.
 EMBEDDING_ID = f"{EMBEDDING_MODEL}@{EMBEDDING_REVISION}"
 
-# Everything DocuMind saves lives in this one folder, so it is easy to back up.
+# Everything DocuMind saves lives in this one folder. Each visit gets its own
+# folder inside VISITS_DIR, so visitors can never see each other's documents.
 DATA_DIR = Path(os.getenv("DATA_DIR", "data"))
-CHROMA_DIR = DATA_DIR / "chroma"
-UPLOAD_DIR = DATA_DIR / "uploads"
-REGISTRY_PATH = DATA_DIR / "registry.db"
+VISITS_DIR = DATA_DIR / "visits"
+
+# Limits for a public site. Memory, processor time and Groq's free daily
+# questions are shared by every visitor, so no one may use them all.
+MAX_DOCUMENTS_PER_VISIT = int(os.getenv("MAX_DOCUMENTS_PER_VISIT", "5"))
+MAX_CHUNKS_PER_DOCUMENT = int(os.getenv("MAX_CHUNKS_PER_DOCUMENT", "500"))  # about 110 pages
+MAX_QUESTIONS_PER_VISIT = int(os.getenv("MAX_QUESTIONS_PER_VISIT", "10"))
+MAX_QUESTIONS_PER_DAY = int(os.getenv("MAX_QUESTIONS_PER_DAY", "90"))  # Groq's free plan: 100
 
 # How many chunks to fetch, and the lowest similarity that still counts as evidence.
 # Chosen from measured scores on the PRD (ADR-018): real questions scored 0.53 or
