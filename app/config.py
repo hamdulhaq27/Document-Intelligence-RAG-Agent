@@ -7,6 +7,11 @@ thresholds live outside the code (PRD section 5, Configurability).
 import os
 from pathlib import Path
 
+from dotenv import load_dotenv
+
+# Copies lines from a local .env file into the environment. A value that is
+# already set in the environment wins, so Docker and CI can override the file.
+load_dotenv()
 MAX_UPLOAD_MB = int(os.getenv("MAX_UPLOAD_MB", "10"))
 MAX_UPLOAD_BYTES = MAX_UPLOAD_MB * 1024 * 1024
 
@@ -32,3 +37,22 @@ DATA_DIR = Path(os.getenv("DATA_DIR", "data"))
 CHROMA_DIR = DATA_DIR / "chroma"
 UPLOAD_DIR = DATA_DIR / "uploads"
 REGISTRY_PATH = DATA_DIR / "registry.db"
+
+# How many chunks to fetch, and the lowest similarity that still counts as evidence.
+# Chosen from measured scores on the PRD (ADR-018): real questions scored 0.53 or
+# more, clearly unrelated ones mostly below 0.50.
+TOP_K = int(os.getenv("TOP_K", "5"))
+MIN_SIMILARITY = float(os.getenv("MIN_SIMILARITY", "0.50"))
+
+
+# The language model that writes answers (ADR-019). The key is a secret:
+# it comes from the environment only, and must never be logged or printed.
+GROQ_API_KEY = os.getenv("GROQ_API_KEY", "")
+LLM_MODEL = os.getenv("LLM_MODEL", "openai/gpt-oss-120b")
+# gpt-oss thinks before it answers. "low" keeps that short, which saves time and tokens.
+LLM_REASONING_EFFORT = os.getenv("LLM_REASONING_EFFORT", "low")
+LLM_TIMEOUT_SECONDS = float(os.getenv("LLM_TIMEOUT_SECONDS", "60"))
+LLM_MAX_RETRIES = int(os.getenv("LLM_MAX_RETRIES", "3"))
+# Upper limit for one reply. For gpt-oss it also counts the hidden thinking tokens.
+MAX_ANSWER_TOKENS = int(os.getenv("MAX_ANSWER_TOKENS", "1500"))
+MAX_QUESTION_CHARS = int(os.getenv("MAX_QUESTION_CHARS", "1000"))
