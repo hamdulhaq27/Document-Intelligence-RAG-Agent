@@ -46,7 +46,13 @@ class Embedder:
         }
         # 2. Run the model: shape is (texts, tokens, 384).
         token_vectors = self._session.run(None, inputs)[0]
-        # 3. Pool: keep the first token, [CLS], which stands for the whole text.
-        vectors = token_vectors[:, 0]
+        # 3. Pool: turn the token vectors into one vector per text.
+        vectors = self._pool(token_vectors, inputs["attention_mask"])
         # 4. Normalize: scale every vector to length 1.
         return vectors / np.linalg.norm(vectors, axis=1, keepdims=True)
+
+    def _pool(
+        self, token_vectors: NDArray[np.float32], attention_mask: NDArray[np.int64]
+    ) -> NDArray[np.float32]:
+        """BGE keeps the first token, [CLS], which stands for the whole text."""
+        return token_vectors[:, 0]

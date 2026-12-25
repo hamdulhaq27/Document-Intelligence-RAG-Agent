@@ -45,9 +45,10 @@ MAX_QUESTIONS_PER_VISIT = int(os.getenv("MAX_QUESTIONS_PER_VISIT", "10"))
 MAX_QUESTIONS_PER_DAY = int(os.getenv("MAX_QUESTIONS_PER_DAY", "90"))  # Groq's free plan: 100
 
 # How many chunks to fetch, and the lowest similarity that still counts as evidence.
-# Chosen from measured scores on the PRD (ADR-018): real questions scored 0.53 or
-# more, clearly unrelated ones mostly below 0.50.
-TOP_K = int(os.getenv("TOP_K", "5"))
+# Measured with evaluation/retrieval.py on 71 questions, 5 documents at a time: the
+# answer is in the top 5 for 77% and in the top 8 for 84%. No answerable question
+# scored below 0.50.
+TOP_K = int(os.getenv("TOP_K", "8"))
 MIN_SIMILARITY = float(os.getenv("MIN_SIMILARITY", "0.50"))
 
 
