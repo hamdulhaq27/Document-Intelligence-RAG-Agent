@@ -18,7 +18,8 @@
     grid-template-columns: 1.05fr 1fr;
     gap: 2.5rem;
     align-items: center;
-    padding: 1.6rem 0 6rem;
+    padding: 5.35rem 0 6rem;
+    /* the top 3.75rem sits under the toolbar that Community Cloud adds */
 }
 
 .hero .name {
