@@ -1,0 +1,1206 @@
+[
+    {
+        "id": "nist-1",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "When will the framework next get a proper review?",
+        "expected": "By 2028 at the latest.",
+        "evidence": [
+            {
+                "document": "nist-ai-rmf-1.0.pdf",
+                "page": 3,
+                "text": "no later than 2028"
+            }
+        ]
+    },
+    {
+        "id": "nist-2",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "Do companies have to follow this framework by law?",
+        "expected": "No, it is voluntary.",
+        "evidence": [
+            {
+                "document": "nist-ai-rmf-1.0.pdf",
+                "page": 7,
+                "text": "The Framework is intended to be voluntary"
+            }
+        ]
+    },
+    {
+        "id": "nist-3",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "Once governance is in place, which step do most organisations do next?",
+        "expected": "The MAP function.",
+        "evidence": [
+            {
+                "document": "nist-ai-rmf-1.0.pdf",
+                "page": 26,
+                "text": "most users of the AI RMF would start with the MAP function"
+            }
+        ]
+    },
+    {
+        "id": "nist-4",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "What kinds of bias are there?",
+        "expected": "Systemic, computational and statistical, and human-cognitive.",
+        "evidence": [
+            {
+                "document": "nist-ai-rmf-1.0.pdf",
+                "page": 23,
+                "text": "systemic, computational and statistical, and human-cognitive"
+            }
+        ]
+    },
+    {
+        "id": "nist-5",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "What should we do if an AI system turns out to be too dangerous?",
+        "expected": "Stop developing and using it safely until the risks are managed.",
+        "evidence": [
+            {
+                "document": "nist-ai-rmf-1.0.pdf",
+                "page": 13,
+                "text": "development and deployment should cease in a safe manner"
+            }
+        ]
+    },
+    {
+        "id": "nist-6",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "Can someone attack an AI by tampering with the data it learns from?",
+        "expected": "Yes, data poisoning is a common security concern.",
+        "evidence": [
+            {
+                "document": "nist-ai-rmf-1.0.pdf",
+                "page": 20,
+                "text": "data poisoning"
+            }
+        ]
+    },
+    {
+        "id": "nist-7",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "What is the difference between explaining an AI and interpreting it?",
+        "expected": "Explaining is how it made a decision; interpreting is why, and what the output means.",
+        "evidence": [
+            {
+                "document": "nist-ai-rmf-1.0.pdf",
+                "page": 21,
+                "text": "whereas interpretability refers to the meaning of AI systems’ output"
+            },
+            {
+                "document": "nist-ai-rmf-1.0.pdf",
+                "page": 22,
+                "text": "Explainability can answer the question of “how”"
+            }
+        ]
+    },
+    {
+        "id": "nist-8",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "Who at the top of a company answers for AI decisions?",
+        "expected": "Executive or senior leadership, including the Board of Directors.",
+        "evidence": [
+            {
+                "document": "nist-ai-rmf-1.0.pdf",
+                "page": 28,
+                "text": "Executive leadership of the organization takes responsibility"
+            },
+            {
+                "document": "nist-ai-rmf-1.0.pdf",
+                "page": 42,
+                "text": "senior leadership, and the Board of Directors"
+            }
+        ]
+    },
+    {
+        "id": "nist-9",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "Why might an AI need more upkeep than normal software?",
+        "expected": "Data, model or concept drift can call for more frequent maintenance.",
+        "evidence": [
+            {
+                "document": "nist-ai-rmf-1.0.pdf",
+                "page": 43,
+                "text": "may require more frequent maintenance"
+            }
+        ]
+    },
+    {
+        "id": "nist-10",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "What are the options for handling a serious risk?",
+        "expected": "Mitigate, transfer, avoid or accept it.",
+        "evidence": [
+            {
+                "document": "nist-ai-rmf-1.0.pdf",
+                "page": 37,
+                "text": "mitigating, transferring, avoiding, or accepting"
+            }
+        ]
+    },
+    {
+        "id": "nist-11",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "Where do I send comments about the playbook?",
+        "expected": "By email to AIframework@nist.gov.",
+        "evidence": [
+            {
+                "document": "nist-ai-rmf-1.0.pdf",
+                "page": 3,
+                "text": "AIframework@nist.gov"
+            }
+        ]
+    },
+    {
+        "id": "prd-1",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "How does the app notice that I uploaded the same file twice?",
+        "expected": "It compares the SHA-256 hash of the file.",
+        "evidence": [
+            {
+                "document": "DocuMind_PRD_v2.1.pdf",
+                "page": 4,
+                "text": "Compute the SHA-256 hash of the file bytes"
+            },
+            {
+                "document": "DocuMind_PRD_v2.1.pdf",
+                "page": 7,
+                "text": "identical SHA-256 is rejected"
+            }
+        ]
+    },
+    {
+        "id": "prd-2",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "Why did you stop using Llama?",
+        "expected": "Groq retired both Llama models for free and developer accounts.",
+        "evidence": [
+            {
+                "document": "DocuMind_PRD_v2.1.pdf",
+                "page": 2,
+                "text": "Groq retired both Llama models"
+            }
+        ]
+    },
+    {
+        "id": "prd-3",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "What happens to pages that are just a photo of text?",
+        "expected": "They are skipped with a warning.",
+        "evidence": [
+            {
+                "document": "DocuMind_PRD_v2.1.pdf",
+                "page": 4,
+                "text": "Skip PDF pages with almost no text"
+            },
+            {
+                "document": "DocuMind_PRD_v2.1.pdf",
+                "page": 2,
+                "text": "Textless pages are skipped with a warning"
+            }
+        ]
+    },
+    {
+        "id": "prd-4",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "Can I ask a follow-up question about the last answer?",
+        "expected": "No, each question is handled on its own for now.",
+        "evidence": [
+            {
+                "document": "DocuMind_PRD_v2.1.pdf",
+                "page": 3,
+                "text": "need a query-rewriting step before retrieval"
+            },
+            {
+                "document": "DocuMind_PRD_v2.1.pdf",
+                "page": 12,
+                "text": "Follow-up questions unsupported"
+            },
+            {
+                "document": "DocuMind_PRD_v2.1.pdf",
+                "page": 5,
+                "text": "retrieve each question independently"
+            }
+        ]
+    },
+    {
+        "id": "prd-5",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "Is my whole file sent to another company?",
+        "expected": "No, only the question and the top chunks go to Groq.",
+        "evidence": [
+            {
+                "document": "DocuMind_PRD_v2.1.pdf",
+                "page": 10,
+                "text": "whole documents, files, and vectors never leave the machine"
+            },
+            {
+                "document": "DocuMind_PRD_v2.1.pdf",
+                "page": 6,
+                "text": "it gets only the system prompt, the question, and the chunks"
+            }
+        ]
+    },
+    {
+        "id": "prd-6",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "How big can a file be?",
+        "expected": "10 MB by default.",
+        "evidence": [
+            {
+                "document": "DocuMind_PRD_v2.1.pdf",
+                "page": 3,
+                "text": "size (10 MB default)"
+            },
+            {
+                "document": "DocuMind_PRD_v2.1.pdf",
+                "page": 4,
+                "text": "over the configured limit (default 10 MB)"
+            },
+            {
+                "document": "DocuMind_PRD_v2.1.pdf",
+                "page": 12,
+                "text": "10 MB limit"
+            }
+        ]
+    },
+    {
+        "id": "shop-1",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "My parcel arrived broken. What do I do?",
+        "expected": "Send a photo within 7 days for a free replacement.",
+        "evidence": [
+            {
+                "document": "store-policy.txt",
+                "page": null,
+                "text": "send a photo within 7 days"
+            }
+        ]
+    },
+    {
+        "id": "shop-2",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "Can my 9-year-old come to the book club alone?",
+        "expected": "No, children under 12 must come with an adult.",
+        "evidence": [
+            {
+                "document": "store-policy.txt",
+                "page": null,
+                "text": "Children under 12 must come with an adult"
+            }
+        ]
+    },
+    {
+        "id": "shop-3",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "I read half the novel and hated it. Can I get my money back?",
+        "expected": "No, opened books can only be exchanged for the same title.",
+        "evidence": [
+            {
+                "document": "store-policy.txt",
+                "page": null,
+                "text": "Opened books can be exchanged for another copy"
+            }
+        ]
+    },
+    {
+        "id": "unrelated-1",
+        "author": "claude",
+        "kind": "unrelated",
+        "question": "What is the tallest mountain in Africa?",
+        "expected": "Not in the documents.",
+        "evidence": []
+    },
+    {
+        "id": "unrelated-2",
+        "author": "claude",
+        "kind": "unrelated",
+        "question": "How long should I boil an egg?",
+        "expected": "Not in the documents.",
+        "evidence": []
+    },
+    {
+        "id": "unrelated-3",
+        "author": "claude",
+        "kind": "unrelated",
+        "question": "Who won the 2022 football World Cup?",
+        "expected": "Not in the documents.",
+        "evidence": []
+    },
+    {
+        "id": "unrelated-4",
+        "author": "claude",
+        "kind": "unrelated",
+        "question": "How do I change a flat tyre?",
+        "expected": "Not in the documents.",
+        "evidence": []
+    },
+    {
+        "id": "unrelated-5",
+        "author": "claude",
+        "kind": "unrelated",
+        "question": "What is the capital of Australia?",
+        "expected": "Not in the documents.",
+        "evidence": []
+    },
+    {
+        "id": "near-1",
+        "author": "claude",
+        "kind": "near_topic",
+        "question": "What is the bookshop's phone number?",
+        "expected": "Related topic, but the documents do not say.",
+        "evidence": []
+    },
+    {
+        "id": "near-2",
+        "author": "claude",
+        "kind": "near_topic",
+        "question": "Does the bookshop sell second-hand books?",
+        "expected": "Related topic, but the documents do not say.",
+        "evidence": []
+    },
+    {
+        "id": "near-3",
+        "author": "claude",
+        "kind": "near_topic",
+        "question": "How much is the fine for ignoring the AI framework?",
+        "expected": "Related topic, but the documents do not say.",
+        "evidence": []
+    },
+    {
+        "id": "near-4",
+        "author": "claude",
+        "kind": "near_topic",
+        "question": "How many people wrote the AI framework?",
+        "expected": "Related topic, but the documents do not say.",
+        "evidence": []
+    },
+    {
+        "id": "near-5",
+        "author": "claude",
+        "kind": "near_topic",
+        "question": "How many people use DocuMind every day?",
+        "expected": "Related topic, but the documents do not say.",
+        "evidence": []
+    },
+    {
+        "id": "paper-attention",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "How many layers does the Transformer's encoder have?",
+        "expected": "6.",
+        "evidence": [
+            {
+                "document": "attention.pdf",
+                "page": 3,
+                "text": "stack of N = 6 identical layers. Each layer"
+            }
+        ]
+    },
+    {
+        "id": "paper-bert",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "What two tasks is BERT trained on before anyone fine-tunes it?",
+        "expected": "Predicting masked words, and predicting whether one sentence follows another.",
+        "evidence": [
+            {
+                "document": "bert.pdf",
+                "page": 1,
+                "text": "we also use a “next sentence prediction” task"
+            },
+            {
+                "document": "bert.pdf",
+                "page": 4,
+                "text": "Task #2: Next Sentence Prediction"
+            },
+            {
+                "document": "bert.pdf",
+                "page": 13,
+                "text": "sum of the mean masked LM likelihood"
+            }
+        ]
+    },
+    {
+        "id": "paper-rag",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "Can a RAG model learn new facts without being trained again?",
+        "expected": "Yes, by replacing its document index.",
+        "evidence": [
+            {
+                "document": "rag.pdf",
+                "page": 2,
+                "text": "non-parametric memory can be replaced to update"
+            },
+            {
+                "document": "rag.pdf",
+                "page": 7,
+                "text": "knowledge can be easily updated at test time"
+            }
+        ]
+    },
+    {
+        "id": "paper-dpr",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "How much better is dense passage retrieval than BM25?",
+        "expected": "9 to 19 percentage points in top-20 accuracy.",
+        "evidence": [
+            {
+                "document": "dpr.pdf",
+                "page": 1,
+                "text": "9%-19% absolute"
+            },
+            {
+                "document": "dpr.pdf",
+                "page": 2,
+                "text": "65.2% vs. 42.9%"
+            }
+        ]
+    },
+    {
+        "id": "paper-sentence-bert",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "How long does BERT need to find the most similar pair among 10,000 sentences?",
+        "expected": "About 65 hours.",
+        "evidence": [
+            {
+                "document": "sentence-bert.pdf",
+                "page": 1,
+                "text": "65 hours"
+            },
+            {
+                "document": "sentence-bert.pdf",
+                "page": 8,
+                "text": "65 hours"
+            }
+        ]
+    },
+    {
+        "id": "paper-hnsw",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "How does HNSW decide which layer a new point goes in?",
+        "expected": "At random, with an exponentially decaying probability.",
+        "evidence": [
+            {
+                "document": "hnsw.pdf",
+                "page": 1,
+                "text": "exponentially decaying"
+            },
+            {
+                "document": "hnsw.pdf",
+                "page": 3,
+                "text": "exponentially decaying"
+            },
+            {
+                "document": "hnsw.pdf",
+                "page": 4,
+                "text": "exponentially decaying"
+            }
+        ]
+    },
+    {
+        "id": "paper-lost-in-the-middle",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "Which part of a long prompt do language models tend to miss?",
+        "expected": "The middle.",
+        "evidence": [
+            {
+                "document": "lost-in-the-middle.pdf",
+                "page": 1,
+                "text": "information in the middle of"
+            },
+            {
+                "document": "lost-in-the-middle.pdf",
+                "page": 2,
+                "text": "information in the middle of"
+            },
+            {
+                "document": "lost-in-the-middle.pdf",
+                "page": 5,
+                "text": "information in the middle of"
+            },
+            {
+                "document": "lost-in-the-middle.pdf",
+                "page": 7,
+                "text": "information in the middle of"
+            },
+            {
+                "document": "lost-in-the-middle.pdf",
+                "page": 11,
+                "text": "information in the middle of"
+            },
+            {
+                "document": "lost-in-the-middle.pdf",
+                "page": 15,
+                "text": "information in the middle of"
+            },
+            {
+                "document": "lost-in-the-middle.pdf",
+                "page": 1,
+                "text": "U-shaped performance curve"
+            },
+            {
+                "document": "lost-in-the-middle.pdf",
+                "page": 2,
+                "text": "U-shaped performance curve"
+            },
+            {
+                "document": "lost-in-the-middle.pdf",
+                "page": 8,
+                "text": "U-shaped performance curve"
+            },
+            {
+                "document": "lost-in-the-middle.pdf",
+                "page": 9,
+                "text": "U-shaped performance curve"
+            },
+            {
+                "document": "lost-in-the-middle.pdf",
+                "page": 15,
+                "text": "U-shaped performance curve"
+            },
+            {
+                "document": "lost-in-the-middle.pdf",
+                "page": 16,
+                "text": "U-shaped performance curve"
+            }
+        ]
+    },
+    {
+        "id": "paper-hyde",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "How can you search well without any labelled examples of good results?",
+        "expected": "Let a model write a hypothetical document and search with its embedding.",
+        "evidence": [
+            {
+                "document": "hyde.pdf",
+                "page": 1,
+                "text": "a hypothetical document"
+            },
+            {
+                "document": "hyde.pdf",
+                "page": 2,
+                "text": "a hypothetical document"
+            },
+            {
+                "document": "hyde.pdf",
+                "page": 1,
+                "text": "hypothetical document."
+            },
+            {
+                "document": "hyde.pdf",
+                "page": 2,
+                "text": "hypothetical document."
+            }
+        ]
+    },
+    {
+        "id": "paper-ragas",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "What three things does RAGAS check in an answer?",
+        "expected": "Faithfulness, answer relevance and context relevance.",
+        "evidence": [
+            {
+                "document": "ragas.pdf",
+                "page": 2,
+                "text": "ree quality aspects, which we argue"
+            },
+            {
+                "document": "ragas.pdf",
+                "page": 4,
+                "text": "faithfulness, answer relevance and context relevance"
+            },
+            {
+                "document": "ragas.pdf",
+                "page": 5,
+                "text": "faithfulness, answer relevance and context relevance"
+            }
+        ]
+    },
+    {
+        "id": "paper-self-rag",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "How does Self-RAG know when it should look something up?",
+        "expected": "It generates special reflection tokens that signal the need for retrieval.",
+        "evidence": [
+            {
+                "document": "self-rag.pdf",
+                "page": 1,
+                "text": "categorized into retrieval and critique tokens"
+            },
+            {
+                "document": "self-rag.pdf",
+                "page": 3,
+                "text": "signal the need for retrieval"
+            },
+            {
+                "document": "self-rag.pdf",
+                "page": 3,
+                "text": "reflection tokens to decide the need for retrieval"
+            },
+            {
+                "document": "self-rag.pdf",
+                "page": 1,
+                "text": "outputs a retrieval token that calls a retriever"
+            },
+            {
+                "document": "self-rag.pdf",
+                "page": 4,
+                "text": "decodes a retrieval token to evaluate"
+            }
+        ]
+    },
+    {
+        "id": "paper-indirect-prompt-injection",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "How could a web page take over a chatbot that reads it?",
+        "expected": "By hiding prompts in content the chatbot is likely to retrieve.",
+        "evidence": [
+            {
+                "document": "indirect-prompt-injection.pdf",
+                "page": 1,
+                "text": "injecting prompts into data likely"
+            },
+            {
+                "document": "indirect-prompt-injection.pdf",
+                "page": 2,
+                "text": "injecting the prompts into data likely"
+            },
+            {
+                "document": "indirect-prompt-injection.pdf",
+                "page": 1,
+                "text": "placed within sources retrieved at inference time"
+            },
+            {
+                "document": "indirect-prompt-injection.pdf",
+                "page": 4,
+                "text": "prompts/instructions written on a page"
+            },
+            {
+                "document": "indirect-prompt-injection.pdf",
+                "page": 6,
+                "text": "insert the prompts in local HTML comments"
+            }
+        ]
+    },
+    {
+        "id": "paper-beir",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "How many datasets are in the BEIR benchmark?",
+        "expected": "18.",
+        "evidence": [
+            {
+                "document": "beir.pdf",
+                "page": 1,
+                "text": "18 publicly available datasets"
+            },
+            {
+                "document": "beir.pdf",
+                "page": 2,
+                "text": "comprising of 18 retrieval datasets"
+            },
+            {
+                "document": "beir.pdf",
+                "page": 3,
+                "text": "18 English zero-shot evaluation datasets"
+            }
+        ]
+    },
+    {
+        "id": "paper-lora",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "Why is LoRA cheaper than normal fine-tuning?",
+        "expected": "The original weights stay frozen and only small added matrices are trained.",
+        "evidence": [
+            {
+                "document": "lora.pdf",
+                "page": 1,
+                "text": "freezes the pretrained model weights"
+            },
+            {
+                "document": "lora.pdf",
+                "page": 5,
+                "text": "do not need to calculate the gradient for the vast majority of the parameters"
+            }
+        ]
+    },
+    {
+        "id": "paper-resnet",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "How deep was the residual network tested on ImageNet?",
+        "expected": "Up to 152 layers.",
+        "evidence": [
+            {
+                "document": "resnet.pdf",
+                "page": 1,
+                "text": "152 layers"
+            },
+            {
+                "document": "resnet.pdf",
+                "page": 2,
+                "text": "152layer residual net"
+            }
+        ]
+    },
+    {
+        "id": "paper-adam",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "What learning rate do the authors of Adam suggest?",
+        "expected": "0.001.",
+        "evidence": [
+            {
+                "document": "adam.pdf",
+                "page": 1,
+                "text": "α = 0.001"
+            }
+        ]
+    },
+    {
+        "id": "paper-chain-of-thought",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "Does asking for reasoning steps help small models too?",
+        "expected": "No, the gains appear only at around 100 billion parameters.",
+        "evidence": [
+            {
+                "document": "chain-of-thought.pdf",
+                "page": 4,
+                "text": "does not positively impact performance for small models"
+            }
+        ]
+    },
+    {
+        "id": "paper-zero-shot-reasoners",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "What sentence can I add to a prompt so the model reasons better?",
+        "expected": "\"Let's think step by step.\"",
+        "evidence": [
+            {
+                "document": "zero-shot-reasoners.pdf",
+                "page": 1,
+                "text": "adding “Let’s think step by step”"
+            },
+            {
+                "document": "zero-shot-reasoners.pdf",
+                "page": 1,
+                "text": "Let’s think step by step"
+            },
+            {
+                "document": "zero-shot-reasoners.pdf",
+                "page": 2,
+                "text": "Let’s think step by step"
+            },
+            {
+                "document": "zero-shot-reasoners.pdf",
+                "page": 3,
+                "text": "Let’s think step by step"
+            },
+            {
+                "document": "zero-shot-reasoners.pdf",
+                "page": 4,
+                "text": "Let’s think step by step"
+            },
+            {
+                "document": "zero-shot-reasoners.pdf",
+                "page": 6,
+                "text": "Let’s think step by step"
+            },
+            {
+                "document": "zero-shot-reasoners.pdf",
+                "page": 7,
+                "text": "Let’s think step by step"
+            },
+            {
+                "document": "zero-shot-reasoners.pdf",
+                "page": 8,
+                "text": "Let’s think step by step"
+            },
+            {
+                "document": "zero-shot-reasoners.pdf",
+                "page": 19,
+                "text": "Let’s think step by step"
+            },
+            {
+                "document": "zero-shot-reasoners.pdf",
+                "page": 20,
+                "text": "Let’s think step by step"
+            },
+            {
+                "document": "zero-shot-reasoners.pdf",
+                "page": 21,
+                "text": "Let’s think step by step"
+            },
+            {
+                "document": "zero-shot-reasoners.pdf",
+                "page": 22,
+                "text": "Let’s think step by step"
+            },
+            {
+                "document": "zero-shot-reasoners.pdf",
+                "page": 23,
+                "text": "Let’s think step by step"
+            },
+            {
+                "document": "zero-shot-reasoners.pdf",
+                "page": 24,
+                "text": "Let’s think step by step"
+            },
+            {
+                "document": "zero-shot-reasoners.pdf",
+                "page": 25,
+                "text": "Let’s think step by step"
+            },
+            {
+                "document": "zero-shot-reasoners.pdf",
+                "page": 26,
+                "text": "Let’s think step by step"
+            },
+            {
+                "document": "zero-shot-reasoners.pdf",
+                "page": 27,
+                "text": "Let’s think step by step"
+            },
+            {
+                "document": "zero-shot-reasoners.pdf",
+                "page": 31,
+                "text": "Let’s think step by step"
+            },
+            {
+                "document": "zero-shot-reasoners.pdf",
+                "page": 32,
+                "text": "Let’s think step by step"
+            },
+            {
+                "document": "zero-shot-reasoners.pdf",
+                "page": 33,
+                "text": "Let’s think step by step"
+            },
+            {
+                "document": "zero-shot-reasoners.pdf",
+                "page": 34,
+                "text": "Let’s think step by step"
+            },
+            {
+                "document": "zero-shot-reasoners.pdf",
+                "page": 36,
+                "text": "Let’s think step by step"
+            },
+            {
+                "document": "zero-shot-reasoners.pdf",
+                "page": 37,
+                "text": "Let’s think step by step"
+            },
+            {
+                "document": "zero-shot-reasoners.pdf",
+                "page": 38,
+                "text": "Let’s think step by step"
+            },
+            {
+                "document": "zero-shot-reasoners.pdf",
+                "page": 39,
+                "text": "Let’s think step by step"
+            },
+            {
+                "document": "zero-shot-reasoners.pdf",
+                "page": 40,
+                "text": "Let’s think step by step"
+            }
+        ]
+    },
+    {
+        "id": "paper-distillation",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "How can a small network learn from a big one?",
+        "expected": "By training on the big network's soft targets.",
+        "evidence": [
+            {
+                "document": "distillation.pdf",
+                "page": 2,
+                "text": "class probabilities produced by the cumbersome model as “soft targets”"
+            }
+        ]
+    },
+    {
+        "id": "paper-dropout",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "How many of the hidden units are switched off during training?",
+        "expected": "Half of them.",
+        "evidence": [
+            {
+                "document": "dropout.pdf",
+                "page": 1,
+                "text": "randomly omitted from the network with a probability of 0.5"
+            },
+            {
+                "document": "dropout.pdf",
+                "page": 1,
+                "text": "randomly omitting half of the feature detectors"
+            }
+        ]
+    },
+    {
+        "id": "paper-gan",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "Who are the counterfeiters and the police in a GAN?",
+        "expected": "The generator is the counterfeiter and the discriminator is the police.",
+        "evidence": [
+            {
+                "document": "gan.pdf",
+                "page": 1,
+                "text": "team of counterfeiters"
+            }
+        ]
+    },
+    {
+        "id": "paper-chinchilla",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "If I double the size of a language model, how much more training data do I need?",
+        "expected": "Twice as much.",
+        "evidence": [
+            {
+                "document": "chinchilla.pdf",
+                "page": 1,
+                "text": "should be scaled equally"
+            },
+            {
+                "document": "chinchilla.pdf",
+                "page": 1,
+                "text": "scaled in equal proportions"
+            },
+            {
+                "document": "chinchilla.pdf",
+                "page": 8,
+                "text": "scaled in equal proportions"
+            }
+        ]
+    },
+    {
+        "id": "paper-atari-dqn",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "How many Atari games was the agent tested on?",
+        "expected": "Seven.",
+        "evidence": [
+            {
+                "document": "atari-dqn.pdf",
+                "page": 1,
+                "text": "seven Atari 2600 games"
+            },
+            {
+                "document": "atari-dqn.pdf",
+                "page": 2,
+                "text": "seven games"
+            },
+            {
+                "document": "atari-dqn.pdf",
+                "page": 6,
+                "text": "seven games"
+            },
+            {
+                "document": "atari-dqn.pdf",
+                "page": 7,
+                "text": "seven games"
+            },
+            {
+                "document": "atari-dqn.pdf",
+                "page": 8,
+                "text": "seven games"
+            },
+            {
+                "document": "atari-dqn.pdf",
+                "page": 6,
+                "text": "seven Atari games"
+            },
+            {
+                "document": "atari-dqn.pdf",
+                "page": 6,
+                "text": "seven popular ATARI games"
+            }
+        ]
+    },
+    {
+        "id": "paper-yolo",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "How fast can YOLO process video?",
+        "expected": "45 frames per second, or 155 for the small version.",
+        "evidence": [
+            {
+                "document": "yolo.pdf",
+                "page": 1,
+                "text": "45 frames per second"
+            }
+        ]
+    },
+    {
+        "id": "paper-datasheets",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "Where did the idea of datasheets for datasets come from?",
+        "expected": "The electronics industry.",
+        "evidence": [
+            {
+                "document": "datasheets.pdf",
+                "page": 1,
+                "text": "In the electronics industry"
+            }
+        ]
+    },
+    {
+        "id": "paper-federated-averaging",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "How much communication does federated averaging save?",
+        "expected": "10 to 100 times fewer rounds.",
+        "evidence": [
+            {
+                "document": "federated-averaging.pdf",
+                "page": 1,
+                "text": "10–100×"
+            }
+        ]
+    },
+    {
+        "id": "paper-adversarial-examples",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "Which animal did the network see after the panda picture was changed?",
+        "expected": "A gibbon.",
+        "evidence": [
+            {
+                "document": "adversarial-examples.pdf",
+                "page": 3,
+                "text": "“gibbon”"
+            }
+        ]
+    },
+    {
+        "id": "paper-gravitational-waves",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "How far away was the source of the gravitational waves?",
+        "expected": "About 410 megaparsecs.",
+        "evidence": [
+            {
+                "document": "gravitational-waves.pdf",
+                "page": 1,
+                "text": "luminosity distance of 410"
+            },
+            {
+                "document": "gravitational-waves.pdf",
+                "page": 1,
+                "text": "−180 Mpc corresponding to"
+            },
+            {
+                "document": "gravitational-waves.pdf",
+                "page": 7,
+                "text": "Luminosity distance 410"
+            }
+        ]
+    },
+    {
+        "id": "paper-u-net",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "How long does U-Net take to process one image?",
+        "expected": "Less than a second for 512 by 512 pixels.",
+        "evidence": [
+            {
+                "document": "u-net.pdf",
+                "page": 1,
+                "text": "takes less than a second"
+            }
+        ]
+    },
+    {
+        "id": "paper-lime",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "How did the classifier really tell wolves from huskies?",
+        "expected": "It looked for snow in the background.",
+        "evidence": [
+            {
+                "document": "lime.pdf",
+                "page": 8,
+                "text": "predicts “Wolf” if there is snow"
+            }
+        ]
+    },
+    {
+        "id": "paper-word2vec",
+        "author": "claude",
+        "kind": "answerable",
+        "question": "What do you get from king minus man plus woman?",
+        "expected": "A vector close to queen.",
+        "evidence": [
+            {
+                "document": "word2vec.pdf",
+                "page": 2,
+                "text": "vector(”King”)"
+            }
+        ]
+    },
+    {
+        "id": "paper-near-1",
+        "author": "claude",
+        "kind": "near_topic",
+        "question": "How much did it cost in dollars to train BERT?",
+        "expected": "The papers do not say.",
+        "evidence": []
+    },
+    {
+        "id": "paper-near-2",
+        "author": "claude",
+        "kind": "near_topic",
+        "question": "Which laptop should I buy to fine-tune a model with LoRA?",
+        "expected": "The papers do not say.",
+        "evidence": []
+    },
+    {
+        "id": "paper-near-3",
+        "author": "claude",
+        "kind": "near_topic",
+        "question": "Who won a Nobel Prize for detecting gravitational waves?",
+        "expected": "The papers do not say.",
+        "evidence": []
+    }
+]

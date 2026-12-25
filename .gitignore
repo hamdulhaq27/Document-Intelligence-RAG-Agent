@@ -13,4 +13,8 @@ __pycache__/
 # Local data: each visit's documents, Chroma vectors and SQLite registry
 data/
 
-evaluation/private/
+private/
+
+# Research papers: python -m evaluation.download fetches them. The NIST one is public domain.
+evaluation/documents/*.pdf
+!evaluation/documents/nist-ai-rmf-1.0.pdf

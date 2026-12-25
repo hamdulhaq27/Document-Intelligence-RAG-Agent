@@ -1,0 +1,177 @@
+[
+    {
+        "filename": "attention.pdf",
+        "arxiv_id": "1706.03762v7",
+        "sha256": "b7d72988fd8107d07f7d278bf0ba6621adb6ed47df74be4014fa4a01f03aff6a"
+    },
+    {
+        "filename": "bert.pdf",
+        "arxiv_id": "1810.04805v2",
+        "sha256": "5692a5514787a8c6727b4ff3b726a3385798bc68e12138d1d4af83947e2acf6e"
+    },
+    {
+        "filename": "rag.pdf",
+        "arxiv_id": "2005.11401v4",
+        "sha256": "23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233"
+    },
+    {
+        "filename": "dpr.pdf",
+        "arxiv_id": "2004.04906v3",
+        "sha256": "3e67fc1a9977715acf722d85f0b7d124b03715e975f6310a4d6c12094190912f"
+    },
+    {
+        "filename": "sentence-bert.pdf",
+        "arxiv_id": "1908.10084v1",
+        "sha256": "92366d22fc0521350d6cbe0ad72bcee754f90e88181d7b4a8e2adb1e7e594fec"
+    },
+    {
+        "filename": "hnsw.pdf",
+        "arxiv_id": "1603.09320v4",
+        "sha256": "f78da128a3ea9ac08d37cfe6c4b641f371f88adb677d6d2bf637d90bad8d414a"
+    },
+    {
+        "filename": "lost-in-the-middle.pdf",
+        "arxiv_id": "2307.03172v3",
+        "sha256": "653b29619eae2ae4b361d7bdcdc06db4bedcb1b0eabe31814036beca8c1af0b1"
+    },
+    {
+        "filename": "hyde.pdf",
+        "arxiv_id": "2212.10496v1",
+        "sha256": "dc0ae3c5584ed146beee122e6a9ad9c48547dde048d53e9be8435d8f1d354531"
+    },
+    {
+        "filename": "ragas.pdf",
+        "arxiv_id": "2309.15217v2",
+        "sha256": "6c24762a3f277fd120ed1adf34b01420ecf92f18ff6d1b5435fa0a09cb804ecb"
+    },
+    {
+        "filename": "self-rag.pdf",
+        "arxiv_id": "2310.11511v1",
+        "sha256": "d9eaa1398abac0df67a9d0933a5bf8b6d9d83d2e72da2a486073cd842dd52978"
+    },
+    {
+        "filename": "indirect-prompt-injection.pdf",
+        "arxiv_id": "2302.12173v2",
+        "sha256": "428e23e8c7e4f89310e113e38d082b3f65548a8b887188ebc536099061800e81"
+    },
+    {
+        "filename": "beir.pdf",
+        "arxiv_id": "2104.08663v4",
+        "sha256": "1925755aeb627123d1a63c66f02e5aa2432f7e92751a02bea7c8c3b6bbb6ec33"
+    },
+    {
+        "filename": "minilm.pdf",
+        "arxiv_id": "2002.10957v2",
+        "sha256": "f2c36bbb2be0ff92d7700a9f46b8998c35eeaf316326a6971acab7e4265c80b5"
+    },
+    {
+        "filename": "bge-c-pack.pdf",
+        "arxiv_id": "2309.07597v5",
+        "sha256": "a5e1d16924173006b0fbb1abf169e69231465c71ab43c03770266bb8d592d849"
+    },
+    {
+        "filename": "lora.pdf",
+        "arxiv_id": "2106.09685v2",
+        "sha256": "e9a0d3128767db616085dc0f4e6e455e672e89af823e8ed1282793682787395a"
+    },
+    {
+        "filename": "resnet.pdf",
+        "arxiv_id": "1512.03385v1",
+        "sha256": "1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a"
+    },
+    {
+        "filename": "adam.pdf",
+        "arxiv_id": "1412.6980v9",
+        "sha256": "eab9c73ae2ceda884b94830bda99312254bac4806f6c9f045cbab90721ecda31"
+    },
+    {
+        "filename": "word2vec.pdf",
+        "arxiv_id": "1301.3781v3",
+        "sha256": "a44d7e22d2005752271c9cc1929c6462d4c8270916b063977992a883e3a54362"
+    },
+    {
+        "filename": "chain-of-thought.pdf",
+        "arxiv_id": "2201.11903v6",
+        "sha256": "7d9f878c23b460e4566aa4ec9201b1abfb3b8faefb2b1356e411cb90fef72a12"
+    },
+    {
+        "filename": "zero-shot-reasoners.pdf",
+        "arxiv_id": "2205.11916v4",
+        "sha256": "43a3d73c77c7f3e115bb85522a4d94aaa54cdb55a0d9e17eb6af3117f39111c7"
+    },
+    {
+        "filename": "distillation.pdf",
+        "arxiv_id": "1503.02531v1",
+        "sha256": "74e6689115c539db499f9d6153edecb364059926fd45402454f8210442444c5a"
+    },
+    {
+        "filename": "dropout.pdf",
+        "arxiv_id": "1207.0580v1",
+        "sha256": "99254d229d2cc9a491b43df15655ba409656e4f883557b6a1a6f35160de2e153"
+    },
+    {
+        "filename": "batch-norm.pdf",
+        "arxiv_id": "1502.03167v3",
+        "sha256": "bdc69e0b568f41d8d3181cc9077a461f58fcdd1c70c9f49efe60a05ee6109655"
+    },
+    {
+        "filename": "gan.pdf",
+        "arxiv_id": "1406.2661v1",
+        "sha256": "ff5819e3a7b713c3bd3107b7de3d51fe0a347aa5d8444f0efdcf2345ef0a8b63"
+    },
+    {
+        "filename": "scaling-laws.pdf",
+        "arxiv_id": "2001.08361v1",
+        "sha256": "a41bd7877fd1a6bcbba096b2619618bd2f90e02488f2365644903eb2f7c6a494"
+    },
+    {
+        "filename": "chinchilla.pdf",
+        "arxiv_id": "2203.15556v1",
+        "sha256": "3a5261e43f4291f7b1bd4cac5ad9e1108810f92d83e926fde13a771672aea6e3"
+    },
+    {
+        "filename": "atari-dqn.pdf",
+        "arxiv_id": "1312.5602v1",
+        "sha256": "8db04120cace173151c77e0faa6f3eaa4207009da66b9417597dc70bfee56d9c"
+    },
+    {
+        "filename": "u-net.pdf",
+        "arxiv_id": "1505.04597v1",
+        "sha256": "a3172b2124f38e260dc2c7ed968d87c31bc94dbc19a42a7ab3dcbd7534319c44"
+    },
+    {
+        "filename": "yolo.pdf",
+        "arxiv_id": "1506.02640v5",
+        "sha256": "54bcd2dd05dc618849e8a94d8b88fe3eeb37f80e96e200600d38f1f733931678"
+    },
+    {
+        "filename": "lime.pdf",
+        "arxiv_id": "1602.04938v3",
+        "sha256": "365079753571d7d14180e9796cf5d8ae53c5ef157f0a585ef8030b2a126eeccb"
+    },
+    {
+        "filename": "model-cards.pdf",
+        "arxiv_id": "1810.03993v2",
+        "sha256": "a4049cdc78c3d635bdfb5165e495b0672d85690d66ccd6f149079d6e11e64aa1"
+    },
+    {
+        "filename": "datasheets.pdf",
+        "arxiv_id": "1803.09010v8",
+        "sha256": "c7f595988ee2c109631d5173fdae37ff1774c68ec17add51bd012f2a6e8792d0"
+    },
+    {
+        "filename": "federated-averaging.pdf",
+        "arxiv_id": "1602.05629v4",
+        "sha256": "2faf5593d9db413dee96a9be6ab9527cb0413b34fd5024aa60db3a5ad5795384"
+    },
+    {
+        "filename": "adversarial-examples.pdf",
+        "arxiv_id": "1412.6572v3",
+        "sha256": "7f6c0a50475149e11e3b7efc9c0a00383652b7cae62f80facd8ae2684ef251e7"
+    },
+    {
+        "filename": "gravitational-waves.pdf",
+        "arxiv_id": "1602.03837v1",
+        "sha256": "e5e864c23d015b69be17e5b5d51b5b462d2829353a867513414b6728f54589c4"
+    }
+]
